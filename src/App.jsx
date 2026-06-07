@@ -41,8 +41,8 @@ function App() {
 
   return (
     <>
-      {/* <Navbar searchData={combinedSearchData} /> */}
-      {/* <Hero /> */}
+      <Navbar searchData={combinedSearchData} />
+      <Hero />
       <div style={{ display: 'flex', flexDirection: 'column', gap: '30px', backgroundColor: 'var(--color-black)', paddingBottom: '50px' }}>
         <Section title="Top Albums" data={topAlbums} type="album" />
         <Section title="New Albums" data={newAlbums} type="album" />
